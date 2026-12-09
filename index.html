@@ -3,11 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Талан.юа</title>
+<title>Талан.юа — благодійний фонд з Харківщини | Talan.ua</title>
+<meta name="description" content="Благодійний фонд «Талан.юа» (Talan.ua) з Харківщини: допомагаємо громадам Пісочина, Солоницівки та області розкривати свій потенціал через людей, культуру та спадщину. Проєкти, звітність, реквізити для пожертв.">
+<meta name="keywords" content="Талан.юа, Talan.ua, talan ua, talan.org.ua, благодійний фонд, благодійний фонд Талан.юа, БФ Талан.юа, БО Талан.юа, благодійна організація благодійний фонд Талан.юа, благодійний фонд Харківська область, благодійний фонд Пісочин, благодійний фонд Солоницівка, Харківщина">
+<link rel="canonical" href="https://talan.org.ua/">
 <link rel="icon" type="image/png" href="/images/favicon.png">
 <link rel="apple-touch-icon" href="/images/favicon.png">
-<meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="Благодійний фонд «Талан.юа» допомагає громадам Харківщини розкривати свій потенціал через людей, культуру та спадщину.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="uk_UA">
+<meta property="og:site_name" content="Талан.юа">
+<meta property="og:title" content="Благодійний фонд «Талан.юа» — Харківщина">
+<meta property="og:description" content="Допомагаємо громадам розкривати свій потенціал через людей, культуру та спадщину.">
+<meta property="og:url" content="https://talan.org.ua/">
+<meta property="og:image" content="https://talan.org.ua/images/team.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NGO", "name": "Благодійна організація «Благодійний фонд «Талан.юа»", "alternateName": ["Талан.юа", "Talan.ua", "Talan ua", "talan.org.ua", "БФ Талан.юа", "БО Талан.юа", "БО БФ Талан.юа", "Благодійний фонд Талан.юа", "CO «Talan.ua»", "Charitable Organization Talan.ua"], "url": "https://talan.org.ua/", "logo": "https://talan.org.ua/images/logo.png", "image": "https://talan.org.ua/images/team.jpg", "description": "Благодійний фонд з Харківщини: культурно-мистецькі ініціативи, розвиток спільнот, відновлення громад, неформальна освіта.", "foundingDate": "2022-08-30", "email": "talan.ua.bf@gmail.com", "telephone": "+380503004803", "address": {"@type": "PostalAddress", "streetAddress": "вул. Шевченка, 33", "addressLocality": "Солоницівка", "addressRegion": "Харківська область", "postalCode": "62370", "addressCountry": "UA"}, "areaServed": ["Пісочин", "Солоницівка", "Харківська область"], "identifier": {"@type": "PropertyValue", "propertyID": "ЄДРПОУ", "value": "44895028"}, "sameAs": ["https://www.instagram.com/talan.ua_fond"], "keywords": "благодійний фонд, Харківська область, Пісочин, Солоницівка, культура, відновлення громад, неформальна освіта"}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;500;700&family=Golos+Text:wght@400;500;600&family=Comfortaa:wght@400&display=swap">
@@ -242,6 +252,7 @@ a.go:hover{text-decoration:underline}
 
 footer{border-top:1px solid var(--line);padding-block:28px;color:var(--muted);font-size:14px}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+footer .about-line{flex-basis:100%;margin:0;max-width:80ch;line-height:1.5}
 </style>
 </head>
 <body>
@@ -265,7 +276,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 <header class="top">
   <div class="wrap">
     <a class="brand" href="#top" aria-label="БО «БФ «Талан.юа», на початок">
-      <img src="/images/logo.png" width="720" height="609" alt="">
+      <img src="/images/logo.png" width="720" height="609" alt="Логотип благодійного фонду Талан.юа (Talan.ua)">
       <span class="brand-name"><b>БО «БФ «Талан.юа»</b><small>CO «Talan.ua»</small></span>
     </a>
     <button class="burger" id="burger" aria-expanded="false" aria-controls="menu">Меню</button>
@@ -286,10 +297,10 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 <main id="top">
   <section class="hero">
     <div class="wrap">
-      <div class="org" id="org"></div>
+      <div class="org" id="org"><span class="l1">Благодійна організація «Благодійний фонд «Талан.юа»</span><span class="l2">Charitable Organization «Talan.ua» · з 2022 року</span></div>
       <div class="stitch" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
-      <h1><span data-t="home.hero.title"></span> <em data-t="home.hero.title_accent"></em></h1>
-      <p class="lead" data-t="home.hero.lead"></p>
+      <h1><span data-t="home.hero.title">Допомагаємо громадам розкривати свій потенціал через</span> <em data-t="home.hero.title_accent">людей, культуру та спадщину</em></h1>
+      <p class="lead" data-t="home.hero.lead">Благодійний фонд «Талан.юа» з Харківщини поєднує гуманітарну допомогу, розвиток спільнот і культурно-мистецькі ініціативи. Облаштовуємо безпечні простори для навчання, бережемо локальну спадщину Пісочина та Солоницівки і робимо культуру ресурсом відновлення.</p>
       <div class="where" id="places"></div>
       <div class="btns">
         <a class="btn primary" href="#donate">Підтримати фонд</a>
@@ -304,7 +315,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
     <div class="wrap">
       <div class="story" id="story">
         <p class="eyebrow">Про фонд</p>
-        <h2 data-t="home.about.title"></h2>
+        <h2 data-t="home.about.title">Відновлення громади починається з людей</h2>
       </div>
       <div>
         <h3 style="margin-bottom:16px">Наші цілі</h3>
@@ -411,6 +422,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 <div class="band" aria-hidden="true"></div>
 <footer>
   <div class="wrap">
+    <p class="about-line">Благодійна організація «Благодійний фонд «Талан.юа» (Talan.ua, БФ/БО «Талан.юа») — благодійний фонд з Харківської області. Працюємо з громадами Пісочина, Солоницівки та інших населених пунктів Харківщини. Офіційний сайт: talan.org.ua.</p>
     <span>© 2022–<span id="year">2026</span> Благодійна організація «Благодійний фонд «Талан.юа» · CO «Talan.ua»</span>
     <span>ЄДРПОУ 44895028</span>
   </div>
